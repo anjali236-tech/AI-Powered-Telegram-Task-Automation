@@ -82,25 +82,6 @@ The workflow is divided into multiple processing paths based on the type of user
 | Incomplete task request | Identifies missing fields and requests information |
 | Invalid or unsupported input | Provides an appropriate fallback response |
 
-## 🔧 Setup & Configuration
-
-### Requirements
-- Activepieces account or self-hosted instance
-- Telegram Bot API token
-- OpenRouter API key
-- Groq API key
-- ClickUp account and API connection
-
-### Basic Setup
-1. Create a Telegram bot using BotFather.
-2. Configure API connections in Activepieces.
-3. Set up OpenRouter and Groq integrations.
-4. Connect your ClickUp workspace.
-5. Import or recreate the workflow in Activepieces.
-6. Configure routing conditions and field mappings.
-7. Test the workflow with text and voice inputs.
-
-**Security Note:** Store API keys, bot tokens, and credentials securely within Activepieces. Never commit sensitive credentials to GitHub.
 
 ## 🎯 Project Objective
 
